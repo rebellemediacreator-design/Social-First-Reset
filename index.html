@@ -1,0 +1,467 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="description" content="E-Book (Web-Edition): Weniger Lärm. Mehr Wirkung. Social First, Fokus, Verteilung, Menschen, Klarheit." />
+  <title>Weniger Lärm. Mehr Wirkung. — E-Book (Web-Edition)</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip" href="#content">Zum Inhalt springen</a>
+
+  <!-- Reading progress -->
+  <div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+
+  <!-- Mobile-first header -->
+  <header class="top" role="banner">
+    <div class="top__inner">
+      <div class="brand" aria-label="E-Book Titel">
+        <div class="brand__kicker">E-Book · Web-Edition</div>
+        <div class="brand__title">Weniger Lärm. Mehr Wirkung.</div>
+      </div>
+
+      <div class="controls" aria-label="Lesewerkzeuge">
+        <button class="chip" type="button" id="tocBtn" aria-controls="toc" aria-expanded="false">
+          <span class="chip__icon" aria-hidden="true">≡</span> Inhalt
+        </button>
+        <button class="chip" type="button" id="fontBtn" aria-label="Schriftgröße umschalten">
+          <span class="chip__icon" aria-hidden="true">A</span> Größe
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- TOC drawer -->
+  <aside class="toc" id="toc" aria-label="Inhaltsverzeichnis" aria-hidden="true">
+    <div class="toc__head">
+      <div class="toc__title">
+        <span class="i-dark i--toc">I</span><span class="rest">nhalt</span>
+      </div>
+      <button class="toc__close" type="button" id="tocClose" aria-label="Inhaltsverzeichnis schließen">×</button>
+    </div>
+
+    <nav class="toc__nav" aria-label="Kapitelnavigation">
+      <a href="#start"><span class="i-dark i--toc">S</span><span class="rest">tart</span></a>
+      <a href="#warum"><span class="i-dark i--toc">W</span><span class="rest">arum Social zur Zeitfalle wird</span></a>
+      <a href="#prinzipien"><span class="i-dark i--toc">D</span><span class="rest">ie 5 Prinzipien, die bleiben</span></a>
+      <a href="#reset"><span class="i-dark i--toc">D</span><span class="rest">er 7-Tage Reset</span></a>
+      <a href="#distribution"><span class="i-dark i--toc">V</span><span class="rest">erteilung: Das Placement-System</span></a>
+      <a href="#menschen"><span class="i-dark i--toc">M</span><span class="rest">enschen bauen Marken</span></a>
+      <a href="#klarheit"><span class="i-dark i--toc">K</span><span class="rest">larheits-Filter (2026)</span></a>
+      <a href="#templates"><span class="i-dark i--toc">T</span><span class="rest">emplates & Formulierungen</span></a>
+      <a href="#checklisten"><span class="i-dark i--toc">C</span><span class="rest">hecklisten</span></a>
+      <a href="#schluss"><span class="i-dark i--toc">S</span><span class="rest">chluss: Weniger machen. Klarer wirken.</span></a>
+    </nav>
+
+    <div class="toc__footer">
+      <div class="badge">Velvet Rose Mist · Ivory Blush · Royal Plum Veil</div>
+      <div class="small">Tippen → Kapitel. ESC → schließen.</div>
+    </div>
+  </aside>
+
+  <main id="content" class="book" role="main">
+    <!-- Cover -->
+    <section class="cover" id="start" aria-label="Cover">
+      <div class="cover__tag">
+        <span class="tag">Social First</span>
+        <span class="tag">Fokus</span>
+        <span class="tag">Verteilung</span>
+        <span class="tag">Klarheit</span>
+      </div>
+
+      <h1 class="h1">
+        <span class="i-dark i--h1">W</span><span class="rest">eniger Lärm.</span><br />
+        <span class="i-dark i--h1">M</span><span class="rest">ehr Wirkung.</span>
+      </h1>
+
+      <p class="lead">
+        Social Media kann dein stärkster Marketingkanal sein. Oder deine größte Zeitfalle.
+        Dieses E-Book ist kein Motivations-Gelaber. Es ist ein Reset – zurück zu dem, was wirklich verkauft.
+      </p>
+
+      <div class="meta">
+        <div class="meta__item">
+          <div class="meta__k"><span class="i-dark i--h2">L</span><span class="rest">esezeit</span></div>
+          <div class="meta__v">ca. 20–30 Minuten</div>
+        </div>
+        <div class="meta__item">
+          <div class="meta__k"><span class="i-dark i--h2">Z</span><span class="rest">iel</span></div>
+          <div class="meta__v">Fokus + Distribution + Vertrauen</div>
+        </div>
+        <div class="meta__item">
+          <div class="meta__k"><span class="i-dark i--h2">U</span><span class="rest">msetzung</span></div>
+          <div class="meta__v">7-Tage Reset + Checklisten</div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+    </section>
+
+    <!-- Why -->
+    <section class="chapter" id="warum" aria-label="Warum Social zur Zeitfalle wird">
+      <h2 class="h2">
+        <span class="i-dark i--h2">W</span><span class="rest">arum Social zur Zeitfalle wird</span>
+      </h2>
+
+      <p>
+        Social wird nicht zur Zeitfalle, weil du „zu wenig Disziplin“ hast.
+        Es wird zur Zeitfalle, weil du ohne Linie postest – und dann hoffst, dass der Algorithmus die Arbeit übernimmt.
+      </p>
+
+      <div class="callout">
+        <p class="callout__title">
+          <span class="i-dark i--h3">D</span><span class="rest">ie harte Wahrheit</span>
+        </p>
+        <p class="callout__text">
+          Wenn dein Content nicht verkauft, ist das selten ein „Reach-Problem“.
+          Es ist ein <strong>Fokus-Problem</strong>, ein <strong>Verteilungs-Problem</strong> oder ein <strong>Vertrauens-Problem</strong>.
+        </p>
+      </div>
+
+      <ul class="list">
+        <li><strong>Fokus fehlt</strong> → du wechselst Themen, Ton und Zielgruppe wie Outfits.</li>
+        <li><strong>Verteilung fehlt</strong> → du postest einmal und nennst es „Marketing“.</li>
+        <li><strong>Vertrauen fehlt</strong> → du klingst wie jede andere Marke, die „Value“ verspricht.</li>
+      </ul>
+
+      <p>
+        Dieses E-Book gibt dir eine Linie, die du wiederholen kannst. Nicht mehr Lärm. Mehr Wirkung.
+      </p>
+    </section>
+
+    <!-- 5 Principles -->
+    <section class="chapter" id="prinzipien" aria-label="Die 5 Prinzipien, die bleiben">
+      <h2 class="h2">
+        <span class="i-dark i--h2">D</span><span class="rest">ie 5 Prinzipien, die bleiben</span>
+      </h2>
+
+      <article class="block">
+        <h3 class="h3"><span class="i-dark i--h3">1</span><span class="rest"> Social First = Ursprung</span></h3>
+        <p>
+          Social ist nicht „auch noch“. Social ist der Anfang der Beziehung.
+          Wer Beziehung baut, baut Kaufbereitschaft – leise, aber zuverlässig.
+        </p>
+        <div class="microgrid">
+          <div class="microcard">
+            <div class="microcard__k"><span class="i-dark i--h3">F</span><span class="rest">rage</span></div>
+            <div class="microcard__v">Was muss jemand über mich glauben, bevor er kauft?</div>
+          </div>
+          <div class="microcard">
+            <div class="microcard__k"><span class="i-dark i--h3">A</span><span class="rest">ntwort</span></div>
+            <div class="microcard__v">Das ist dein Content-Kern. Alles andere ist Deko.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="block">
+        <h3 class="h3"><span class="i-dark i--h3">2</span><span class="rest"> Fokus schlägt Masse</span></h3>
+        <p>
+          Ein Primärkanal + ein Sekundärkanal. Der Rest ist Verteilung.
+          Mehr Kanäle machen dich nicht größer – nur lauter.
+        </p>
+        <ul class="list">
+          <li><strong>Primärkanal</strong>: hier entsteht die Beziehung (Community/Kommentare/DMs).</li>
+          <li><strong>Sekundärkanal</strong>: hier wird die Idee gespiegelt (Reichweite/SEO/Entdeckung).</li>
+        </ul>
+      </article>
+
+      <article class="block">
+        <h3 class="h3"><span class="i-dark i--h3">3</span><span class="rest"> Verteilung entscheidet</span></h3>
+        <p>
+          Der gleiche Gedanke kann wirken – wenn er richtig platziert wird.
+          Verteilung ist nicht „Reposten“. Verteilung ist: <strong>ein Gedanke, mehrere Einstiege</strong>.
+        </p>
+        <div class="callout">
+          <p class="callout__title"><span class="i-dark i--h3">R</span><span class="rest">egel</span></p>
+          <p class="callout__text">
+            Wenn ein Post gut ist, wird er nicht einmal gepostet. Er wird <strong>geführt</strong>.
+            Über Tage. Über Formate. Über Perspektiven.
+          </p>
+        </div>
+      </article>
+
+      <article class="block">
+        <h3 class="h3"><span class="i-dark i--h3">4</span><span class="rest"> Menschen bauen Marken</span></h3>
+        <p>
+          Corporate Influencer & Personal Branding sind Vertrauen mit Gesicht.
+          Ein Logo kann Kompetenz behaupten. Ein Mensch kann sie beweisen.
+        </p>
+        <ul class="list">
+          <li><strong>Gesicht</strong>: Haltung, Stimme, Grenzen.</li>
+          <li><strong>Beweis</strong>: Beispiele, Prozesse, Entscheidungen, Fehler.</li>
+          <li><strong>Wiederholung</strong>: gleiche Linie, neuer Blickwinkel.</li>
+        </ul>
+      </article>
+
+      <article class="block">
+        <h3 class="h3"><span class="i-dark i--h3">5</span><span class="rest"> Klarheit schlägt Trends</span></h3>
+        <p>
+          2026 gewinnt, wer weniger macht – aber klarer.
+          Klarheit ist ein System: was du tust, was du nicht tust, und warum.
+        </p>
+      </article>
+    </section>
+
+    <!-- 7-day reset -->
+    <section class="chapter" id="reset" aria-label="Der 7-Tage Reset">
+      <h2 class="h2">
+        <span class="i-dark i--h2">D</span><span class="rest">er 7-Tage Reset</span>
+      </h2>
+
+      <p>
+        Das Ziel ist nicht „mehr posten“. Das Ziel ist: <strong>weniger Entscheidungen pro Woche</strong>.
+        Ein System, das wiederholbar ist.
+      </p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step__n">Tag 1</div>
+          <div class="step__t"><span class="i-dark i--h3">L</span><span class="rest">inie</span></div>
+          <div class="step__p">Schreibe 1 Satz: „Ich helfe X, Y zu erreichen, ohne Z.“</div>
+        </div>
+        <div class="step">
+          <div class="step__n">Tag 2</div>
+          <div class="step__t"><span class="i-dark i--h3">T</span><span class="rest">hema</span></div>
+          <div class="step__p">Wähle 3 Themen-Säulen. Alles andere ist „Später“.</div>
+        </div>
+        <div class="step">
+          <div class="step__n">Tag 3</div>
+          <div class="step__t"><span class="i-dark i--h3">A</span><span class="rest">ngebot</span></div>
+          <div class="step__p">Formuliere Ergebnis + Beweis + Grenze (was du NICHT tust).</div>
+        </div>
+        <div class="step">
+          <div class="step__n">Tag 4</div>
+          <div class="step__t"><span class="i-dark i--h3">F</span><span class="rest">ormate</span></div>
+          <div class="step__p">Wähle 2 Formate, die du wirklich durchziehst.</div>
+        </div>
+        <div class="step">
+          <div class="step__n">Tag 5</div>
+          <div class="step__t"><span class="i-dark i--h3">V</span><span class="rest">erteilung</span></div>
+          <div class="step__p">Plane 1 Gedanke → 5 Ausspielungen. Keine neuen Ideen, nur neue Einstiege.</div>
+        </div>
+        <div class="step">
+          <div class="step__n">Tag 6</div>
+          <div class="step__t"><span class="i-dark i--h3">M</span><span class="rest">enschen</span></div>
+          <div class="step__p">Baue Beweis-Content: Prozess, Entscheidung, Beispiel, Ergebnis.</div>
+        </div>
+        <div class="step">
+          <div class="step__n">Tag 7</div>
+          <div class="step__t"><span class="i-dark i--h3">K</span><span class="rest">larheit</span></div>
+          <div class="step__p">Streiche 30%: Formate, Themen, Aktivitäten. Raum ist Wirkung.</div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <p class="callout__title"><span class="i-dark i--h3">S</span><span class="rest">tandard-Woche ab jetzt</span></p>
+        <p class="callout__text">
+          1 Kernidee pro Woche. 2–3 Ausspielungen im Primärkanal. 2–4 Verteilungen im Sekundärkanal.
+          Wiederholen. Schärfen. Nicht eskalieren.
+        </p>
+      </div>
+    </section>
+
+    <!-- Distribution system -->
+    <section class="chapter" id="distribution" aria-label="Verteilung: Das Placement-System">
+      <h2 class="h2">
+        <span class="i-dark i--h2">V</span><span class="rest">erteilung: Das Placement-System</span>
+      </h2>
+
+      <p>
+        Verteilung bedeutet: ein Gedanke bekommt mehrere Türen.
+        Du baust nicht mehr Content. Du baust mehr Einstiege.
+      </p>
+
+      <div class="matrix">
+        <div class="matrix__head"><span class="i-dark i--h3">1</span><span class="rest"> Gedanke</span></div>
+        <div class="matrix__body">
+          <div class="matrix__item"><strong>These</strong><br>„Weniger Kanäle, mehr Konsequenz.“</div>
+          <div class="matrix__item"><strong>Story</strong><br>„Wie Social zur Zeitfalle wurde – und wie ich es gekappt habe.“</div>
+          <div class="matrix__item"><strong>Beweis</strong><br>„Was sich verändert hat: mehr Rückfragen, weniger Posts, mehr Abschlüsse.“</div>
+          <div class="matrix__item"><strong>Gegenthese</strong><br>„Warum ‚mehr posten‘ kurzfristig wirkt – langfristig Vertrauen frisst.“</div>
+          <div class="matrix__item"><strong>How-to</strong><br>„Primärkanal wählen: 3 Kriterien. Sekundärkanal: 2 Regeln.“</div>
+          <div class="matrix__item"><strong>Grenze</strong><br>„Was ich nicht mehr mache: Trends, Daily-Stress, leere Reels.“</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- People build brands -->
+    <section class="chapter" id="menschen" aria-label="Menschen bauen Marken">
+      <h2 class="h2">
+        <span class="i-dark i--h2">M</span><span class="rest">enschen bauen Marken</span>
+      </h2>
+
+      <p>
+        Vertrauen entsteht nicht durch „Professionell“. Vertrauen entsteht durch <strong>erkennbar</strong>.
+        Wenn Menschen dich nicht erkennen, können sie dich nicht wählen.
+      </p>
+
+      <div class="callout">
+        <p class="callout__title"><span class="i-dark i--h3">D</span><span class="rest">ie 3 Bausteine von Vertrauen</span></p>
+        <p class="callout__text">
+          <strong>Haltung</strong> · <strong>Beweis</strong> · <strong>Wiederholung</strong>
+        </p>
+      </div>
+
+      <ul class="list">
+        <li><strong>Haltung</strong>: „Wenn du Bestätigung suchst, Harmonie willst oder eine Marke brauchst, die jedem gefällt – bist du hier falsch.“</li>
+        <li><strong>Beweis</strong>: Zeig Entscheidungen, Prozess, Kundenlogik, Grenzen.</li>
+        <li><strong>Wiederholung</strong>: Gleiche Linie, neue Geschichte – nicht neue Identität.</li>
+      </ul>
+    </section>
+
+    <!-- Clarity filter -->
+    <section class="chapter" id="klarheit" aria-label="Klarheits-Filter (2026)">
+      <h2 class="h2">
+        <span class="i-dark i--h2">K</span><span class="rest">larheits-Filter (2026)</span>
+      </h2>
+
+      <p>
+        Klarheit ist eine Entscheidung, die du jeden Tag wiederholst.
+        Der Filter ist brutal simpel:
+      </p>
+
+      <div class="filters">
+        <div class="filter">
+          <div class="filter__q"><span class="i-dark i--h3">1</span><span class="rest">. Bringt das Vertrauen?</span></div>
+          <div class="filter__a">Wenn nein: weg. Wenn vielleicht: umformulieren.</div>
+        </div>
+        <div class="filter">
+          <div class="filter__q"><span class="i-dark i--h3">2</span><span class="rest">. Bringt das Nähe oder nur Reichweite?</span></div>
+          <div class="filter__a">Reichweite ohne Nähe ist Publikum. Kein Geschäft.</div>
+        </div>
+        <div class="filter">
+          <div class="filter__q"><span class="i-dark i--h3">3</span><span class="rest">. Kann ich das 12 Wochen wiederholen?</span></div>
+          <div class="filter__a">Wenn nein: Trend-Häppchen. Kein System.</div>
+        </div>
+        <div class="filter">
+          <div class="filter__q"><span class="i-dark i--h3">4</span><span class="rest">. Wird das meinem Angebot gerecht?</span></div>
+          <div class="filter__a">Wenn Content „nett“ ist, aber Angebot „Premium“ – passt es nicht.</div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <p class="callout__title"><span class="i-dark i--h3">D</span><span class="rest">ie Nicht-machen-Liste</span></p>
+        <p class="callout__text">
+          Keine Trends, die dich verbiegen. Keine Formate, die du hasst. Keine Versprechen, die du nicht beweisen willst.
+          2026 gewinnt, wer weniger macht – aber klarer.
+        </p>
+      </div>
+    </section>
+
+    <!-- Templates -->
+    <section class="chapter" id="templates" aria-label="Templates und Formulierungen">
+      <h2 class="h2">
+        <span class="i-dark i--h2">T</span><span class="rest">emplates & Formulierungen</span>
+      </h2>
+
+      <div class="cards">
+        <div class="card">
+          <div class="card__t"><span class="i-dark i--h3">H</span><span class="rest">ook-Template</span></div>
+          <div class="card__b">
+            <p><strong>„X kann dein stärkster Kanal sein. Oder deine größte Zeitfalle.“</strong></p>
+            <p>Dann: 1 Satz Wahrheit + 1 Satz Konsequenz + 1 klare Regel.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__t"><span class="i-dark i--h3">P</span><span class="rest">ositionierungs-Satz</span></div>
+          <div class="card__b">
+            <p><strong>„Ich helfe [Zielgruppe], [Ergebnis] zu erreichen, ohne [toxische Standard-Lösung].“</strong></p>
+            <p>Beispiel: „… ohne 24/7 Content-Stress.“</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__t"><span class="i-dark i--h3">B</span><span class="rest">eweis-Post</span></div>
+          <div class="card__b">
+            <p><strong>„So habe ich entschieden – und das hat es verändert.“</strong></p>
+            <p>Struktur: Kontext → Entscheidung → Warum → Ergebnis → Regel.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__t"><span class="i-dark i--h3">G</span><span class="rest">renzen-Statement</span></div>
+          <div class="card__b">
+            <p><strong>„Wenn du X willst, bist du hier falsch.“</strong></p>
+            <p>Das wirkt wie ein Filter – und zieht genau die richtigen an.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checklists -->
+    <section class="chapter" id="checklisten" aria-label="Checklisten">
+      <h2 class="h2">
+        <span class="i-dark i--h2">C</span><span class="rest">hecklisten</span>
+      </h2>
+
+      <div class="checklist">
+        <div class="checklist__title"><span class="i-dark i--h3">K</span><span class="rest">anal-Wahl (Primär)</span></div>
+        <label class="cb"><input type="checkbox"> Ich bekomme dort echte Gespräche (Kommentare/DMs).</label>
+        <label class="cb"><input type="checkbox"> Mein Format passt (Text/Carousel/Stories – ohne mich zu verbiegen).</label>
+        <label class="cb"><input type="checkbox"> Ich kann 12 Wochen konstant liefern.</label>
+      </div>
+
+      <div class="checklist">
+        <div class="checklist__title"><span class="i-dark i--h3">V</span><span class="rest">erteilung (Sekundär)</span></div>
+        <label class="cb"><input type="checkbox"> 1 Kernidee pro Woche – mehrere Einstiege.</label>
+        <label class="cb"><input type="checkbox"> Wiederholung ist geplant, nicht peinlich.</label>
+        <label class="cb"><input type="checkbox"> Jede Ausspielung hat ein klares Ziel (Nähe/Beweis/Einladung).</label>
+      </div>
+
+      <div class="checklist">
+        <div class="checklist__title"><span class="i-dark i--h3">K</span><span class="rest">larheit (täglich)</span></div>
+        <label class="cb"><input type="checkbox"> Passt das zu meiner Linie?</label>
+        <label class="cb"><input type="checkbox"> Stärkt das Vertrauen – oder füllt es nur den Feed?</label>
+        <label class="cb"><input type="checkbox"> Kann ich das wiederholen, ohne auszubrennen?</label>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section class="chapter" id="schluss" aria-label="Schluss">
+      <h2 class="h2">
+        <span class="i-dark i--h2">S</span><span class="rest">chluss: Weniger machen. Klarer wirken.</span>
+      </h2>
+
+      <p>
+        Social Media ist ein Verstärker. Für Klarheit – oder für Chaos.
+        Du brauchst nicht mehr Inhalte. Du brauchst eine Linie, die du wiederholst.
+      </p>
+
+      <div class="callout">
+        <p class="callout__title"><span class="i-dark i--h3">D</span><span class="rest">er Satz, der bleibt</span></p>
+        <p class="callout__text">
+          2026 gewinnt, wer weniger macht – aber klarer.
+        </p>
+      </div>
+
+      <div class="endcap">
+        <a class="endcap__link" href="#start">
+          <span class="i-dark i--h3">Z</span><span class="rest">urück zum Anfang</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="foot" role="contentinfo">
+      <div class="foot__brand">
+        <div class="foot__line">
+          🖤RE:BELLE™ Media. The Art of Feeling. Amplified. 🖤 newwomanintheshop.com 🖤 rebellemedia.de
+        </div>
+        <div class="foot__line">🖤 rebelle.media.creator@gmail.com</div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
